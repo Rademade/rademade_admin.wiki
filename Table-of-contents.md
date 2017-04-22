@@ -1,4 +1,4 @@
 Documentation
 
 Additional Features:
-- filtering
+- [filtering](https://github.com/Rademade/rademade_admin/wiki/filtering)
