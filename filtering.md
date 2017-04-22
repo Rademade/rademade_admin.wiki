@@ -13,6 +13,7 @@ Steps for adding filters:
 + Create views/rademade_admin/_blocks/_filters.html.erb:
 
 <details>
+
   ```html
     <div class="content-box custom-filter">
     <div class="clear"></div>
@@ -69,6 +70,7 @@ Steps for adding filters:
       </form>
     </div>
   ```
+
 </details>
 
 + Add this to abstract admin controller:
@@ -79,6 +81,7 @@ Steps for adding filters:
 + And define that module and modify the code is needed(f.e. if you dont need translation filters - remove them)
 
 <details>
+
   ```rb
     # frozen_string_literal: true
     module Health24Admin
@@ -318,7 +321,9 @@ Steps for adding filters:
 
     end
   ```
+
 </details>
+
 
 + Define your own config method in controller on which route you want to perform filtering, example: 
 
