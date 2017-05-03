@@ -3,10 +3,10 @@
 1. Add gem `rademade_admin` to Gemfile (and `bcrypt` for secure passwords)
 
     <sub># app/Gemfile</sub>
-```ruby
-gem 'rademade_admin', github: 'Rademade/rademade_admin', :branch => 'feature/rails-5'
-gem 'bcrypt', '~> 3.1.7'
-```
+    ```ruby
+    gem 'rademade_admin', github: 'Rademade/rademade_admin', :branch => 'feature/rails-5'
+    gem 'bcrypt', '~> 3.1.7'
+    ```
     >bundle
 2. Update `config/initializers/assets.rb` and install assets:
 
